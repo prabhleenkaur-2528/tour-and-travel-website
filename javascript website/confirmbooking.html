@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Booking Summary</title>
+
+<style>
+    .bg-gif {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+    opacity: 0.2;
+}
+    body {
+    font-family: Arial;
+    background: linear-gradient(135deg, #ecfeff, #cffafe);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+    opacity: 0;
+    transform: scale(0.95);
+    animation: fadeZoom 0.6s ease forwards;
+}
+
+
+@keyframes fadeZoom {
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+
+.card {
+    background: white;
+    padding: 60px;
+    border-radius: 30px;
+    width: 500px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+
+    transform: translateY(40px) scale(0.95);
+    opacity: 0;
+    animation: cardPop 0.7s ease forwards;
+    animation-delay: 0.3s;
+}
+
+@keyframes cardPop {
+    to {
+        transform: translateY(0) scale(1);
+        opacity: 1;
+    }
+}
+
+
+h2 {
+    text-align: left;
+    padding-bottom:35px ;
+    color: #06b6d4;
+    font-size: 60px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+
+p {
+    margin: 10px 0;
+    font-size: 25px;
+    padding: 5px;
+    transition: transform 0.2s ease;
+}
+
+
+
+
+.total {
+    font-size: 35px;
+    font-weight: bold;
+    color: #0ea5e9;
+}
+
+
+button {
+    margin-top: 20px;
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(135deg, #06b6d4, #0ea5e9);
+    color: white;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    font-size: 25px;
+    font-weight:50px ;
+
+    transition: all 0.3s ease;
+}
+
+
+button:hover {
+    transform: translateY(-3px) scale(1.03);
+    box-shadow: 0 10px 25px rgba(14,165,233,0.4);
+    background: linear-gradient(135deg, #0891b2, #0284c7);
+}
+
+
+button:active {
+    transform: scale(0.97);
+}
+#package{
+  
+   text-align: center;
+    padding-bottom:25px ;
+    color: #a0e1ec;
+    font-size: 60px;
+    margin-bottom: 15px;
+    font-weight: bolder;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif ;
+
+}
+.emoji{
+    font-size: 50px;
+}
+
+
+</style>
+</head>
+
+<body>
+    <img src="https://i.gifer.com/origin/03/03270abe66b1c66ef8832c57aa6da0c1_w200.gif" class="bg-gif">
+
+<div class="card">
+    <h2>Booking Summary ✈️</h2>
+    <p><b></b><span class="emoji">📍</span>  <span id="package"></span></p>
+    <p><b>Name:</b> <span id="name"></span></p>
+    <p><b>Email:</b> <span id="email"></span></p>
+    <p><b>Phone:</b> <span id="phone"></span></p>
+
+   
+    <p><b>Price per person:</b> ₹<span id="price"></span></p>
+    <p><b>People:</b> <span id="people"></span></p>
+    <p><b>Start Date:</b> <span id="startDate"></span></p>
+    <p><b>End Date:</b> <span id="endDate"></span></p>
+
+
+    <p class="total">Total: <span id="total"></span></p>
+
+  <button onclick="window.location.href='index.html'">
+    Book Another
+</button>
+</div>
+
+<script>
+
+const params = new URLSearchParams(window.location.search);
+
+document.getElementById("name").innerText = params.get("name");
+document.getElementById("email").innerText = params.get("email");
+document.getElementById("phone").innerText = params.get("phone");
+
+document.getElementById("package").innerText = params.get("package");
+document.getElementById("price").innerText = params.get("price");
+document.getElementById("people").innerText = params.get("people");
+document.getElementById("total").innerText = params.get("total");
+document.getElementById("startDate").innerText = params.get("startDate");
+document.getElementById("endDate").innerText = params.get("endDate");
+
+
+function saveBooking() {
+    const booking = {
+        name: params.get("name"),
+        email: params.get("email"),
+        phone: params.get("phone"),
+        package: params.get("package"),
+        price: params.get("price"),
+        people: params.get("people"),
+        total: params.get("total"),
+        startDate: params.get("startDate"),
+        endDate: params.get("endDate")
+    };
+
+    
+    if (!booking.name || !booking.package || !booking.total) {
+        console.log("Invalid booking — not saved");
+        return;
+    }
+
+     let bookings = JSON.parse(localStorage.getItem("bookings")) || [];
+
+    bookings.push(booking);
+
+      localStorage.setItem("bookings", JSON.stringify(bookings));
+}
+
+saveBooking();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,323 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book Your Trip</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.center-box {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.package-Name {
+    font-size: 28px;
+    font-weight: bold;
+    color: #222;
+}
+
+.package-Price {
+    font-size: 20px;
+    color: #0077ff;
+    margin-top: 5px;
+}
+
+body {
+    opacity: 0;
+    transform: scale(0.98);
+    animation: fadeZoom 0.6s ease forwards;
+    font-family: 'Poppins', sans-serif;
+    background: #ecfeff;
+}
+
+@keyframes fadeZoom {
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.booking-container {
+    max-width: 900px;
+    margin: 100px auto;
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+}
+
+h1 {
+    text-align: center;
+    color: #0891b2;
+    margin-bottom: 30px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    font-weight: 600;
+    display: block;
+    margin-bottom: 8px;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: 2px solid #a5f3fc;
+    font-size: 15px;
+}
+
+.row {
+    display: flex;
+    gap: 20px;
+}
+
+.row .form-group {
+    flex: 1;
+}
+
+.price-box {
+    background: #ecfeff;
+    padding: 20px;
+    border-radius: 12px;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.total-price {
+    font-size: 24px;
+    color: #06b6d4;
+    font-weight: bold;
+}
+
+.btn {
+    width: 100%;
+    padding: 15px;
+    margin-top: 20px;
+    background: #06b6d4;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #0891b2;
+}
+
+.success {
+    display: none;
+    text-align: center;
+    margin-top: 20px;
+    color: green;
+    font-weight: 600;
+}
+
+@media (max-width: 768px) {
+    .row {
+        flex-direction: column;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="booking-container">
+<h1>Book Your Trip ✈️</h1>
+
+<form id="bookingForm">
+
+<!-- NEW CATEGORY DROPDOWN -->
+<div class="form-group">
+<label>Select Package Type</label>
+<select id="categorySelect">
+    <option value="">Select Type</option>
+    <option value="hot">Hot Deals</option>
+    <option value="value">Value for Money</option>
+    <option value="luxury">Luxury</option>
+    <option value="india">India Travel</option>
+</select>
+</div>
+
+<div class="form-group">
+<label>Selected Package</label>
+<select id="packageName">
+    <option value="">Select Package</option>
+</select>
+</div>
+
+
+
+<div class="row">
+<div class="form-group">
+<label>Price (per person)</label>
+<input type="number" id="price" readonly>
+</div>
+
+<div class="form-group">
+<label>Number of Travelers</label>
+<input type="number" id="people" value="1" min="1">
+</div>
+</div>
+
+<div class="row">
+<div class="form-group">
+<label>Start Date</label>
+<input type="date" id="start-date" required>
+</div>
+
+<div class="form-group">
+<label>End Date</label>
+<input type="date"id="end-date" required>
+</div>
+</div>
+
+<div class="form-group">
+<label>Your Name</label>
+<input type="text" required>
+</div>
+
+<div class="row">
+<div class="form-group">
+<label>Email</label>
+<input type="email" required>
+</div>
+
+<div class="form-group">
+<label>Phone</label>
+<input type="tel" id="phone" pattern="[0-9]{10}" required>
+</div>
+</div>
+
+<div class="price-box">
+<p>Total Price</p>
+<div class="total-price" id="totalPrice">₹0</div>
+</div>
+
+
+<button type="submit" class="btn">Confirm Booking</button>
+
+<div class="success" id="successMsg">
+✅ Booking Confirmed! We will contact you soon.
+</div>
+
+</form>
+</div>
+
+<script>
+
+document.getElementById("bookingForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const packageDropdown = document.getElementById("packageName");
+    const packageName = packageDropdown.options[packageDropdown.selectedIndex].text;
+
+    const price = document.getElementById("price").value;
+    const people = document.getElementById("people").value;
+    const total = document.getElementById("totalPrice").innerText;
+
+    const name = document.querySelector("input[type='text']").value;
+    const email = document.querySelector("input[type='email']").value;
+    const phone = document.querySelector("input[type='tel']").value;
+    const startDate = document.getElementById("start-date").value;
+    const endDate = document.getElementById("end-date").value;
+
+    // 🔥 REDIRECT WITH DATA
+    window.location.href = `confirmbooking.html?package=${encodeURIComponent(packageName)}&price=${price}&people=${people}&total=${total}&name=${encodeURIComponent(name)}&email=${encodeURIComponent(email)}&phone=${phone}&startDate=${startDate}&endDate=${endDate}`;});
+const people = document.getElementById("people");
+const price = document.getElementById("price");
+const total = document.getElementById("totalPrice");
+
+function updateTotal() {
+    total.innerText = "₹" + (people.value * price.value);
+}
+
+people.addEventListener("input", updateTotal);
+
+// ===== NEW CASCADING DROPDOWN FEATURE =====
+const packageData = {
+    hot: [
+        { name: "Maldives Escape", price: 119999 },
+        { name: "Bali Paradise", price: 44999 },
+        { name: "Thailand Bliss", price: 39999 },
+        { name: "Dubai Luxury", price: 89999 },
+        { name: "Swiss Alps", price: 129999 },
+        { name: "Goa Beach Vibes", price: 19999 }
+    ],
+    value: [
+        { name: "Bali", price: 55000 },
+        { name: "Vietnam", price: 48000 },
+        { name: "Thailand Extended", price: 52000 },
+        { name: "Sri Lanka", price: 49000 },
+        { name: "Nepal", price: 42000 },
+        { name: "Indonesia", price: 68000 }
+    ],
+    luxury: [
+        { name: "Australia", price: 500000 },
+        { name: "Paris", price: 350000 },
+        { name: "Switzerland", price: 400000 }
+    ],
+    india: [
+        { name: "Assam", price: 30000 },
+        { name: "Manali", price: 28000 },
+        { name: "Kerala", price: 35000 },
+        { name: "Jaipur", price: 22000 },
+        { name: "Kashmir", price: 48000 },
+        { name: "Rishikesh", price: 27000 }
+    ]
+};
+
+const categoryDropdown = document.getElementById("categorySelect");
+const packageDropdown = document.getElementById("packageName");
+const priceField = document.getElementById("price");
+
+// CATEGORY CHANGE
+categoryDropdown.addEventListener("change", function () {
+    const selected = this.value;
+
+    packageDropdown.innerHTML = '<option value="">Select Package</option>';
+    priceField.value = "";
+
+    if (selected && packageData[selected]) {
+        packageData[selected].forEach((pkg, index) => {
+            let option = document.createElement("option");
+            option.textContent = pkg.name;
+            option.value = index;
+            packageDropdown.appendChild(option);
+        });
+    }
+});
+
+// PACKAGE CHANGE
+packageDropdown.addEventListener("change", function () {
+    const category = categoryDropdown.value;
+    const index = this.value;
+
+    if (category && index !== "") {
+        priceField.value = packageData[category][index].price;
+        updateTotal();
+    }
+});
+
+// FORM SUBMI[poiusT
+document.getElementById("bookingForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+    document.getElementById("successMsg").style.display = "block";
+});
+
+</script>
+
+</body>
+</html>

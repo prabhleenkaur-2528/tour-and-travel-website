@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Trips</title>
+</head>
+<style>
+
+
+body {
+    font-family: Arial;
+    background: linear-gradient(135deg, #ecfeff, #cffafe);
+    margin: 0;
+    padding: 40px;
+
+    opacity: 0;
+    transform: scale(0.95);
+    animation: fadeZoom 0.6s ease forwards;
+}
+
+
+@keyframes fadeZoom {
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+h2 {
+    text-align: center;
+    color: #06b6d4;
+    font-size: 40px;
+    margin-bottom: 30px;
+}
+
+
+#bookedTrips {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+
+.trip-card {
+    background: white;
+    width: 300px;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+
+    transform: translateY(40px) scale(0.95);
+    opacity: 0;
+    animation: cardPop 0.6s ease forwards;
+}
+
+
+
+
+@keyframes cardPop {
+    to {
+        transform: translateY(0) scale(1);
+        opacity: 1;
+    }
+}
+
+
+.trip-card h3 {
+    color: #0ea5e9;
+    margin-bottom: 20px;
+    justify-content: center;
+}
+
+.trip-card p {
+    margin: 5px 0;
+    font-size: 16px;
+}
+
+
+.total {
+    font-weight: bold;
+    color: #06b6d4;
+}
+
+
+.trip-card:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 15px 40px rgba(14,165,233,0.3);
+    transition: 0.3s;
+}
+
+</style>
+<body>
+
+<h2>My Booked Trips</h2>
+
+<div id="bookedTrips"></div>
+
+<script>
+let bookings = JSON.parse(localStorage.getItem("bookings")) || [];
+const container = document.getElementById("bookedTrips");
+
+bookings.forEach(b => {
+    container.innerHTML += `
+        <div class="trip-card">
+            <h3>${b.package}</h3>
+            <p><b>Name:</b> ${b.name}</p>
+            <p><b>People:</b> ${b.people}</p>
+            <p class="total">Total: ${b.total}</p>
+            <p><b>Dates:</b> ${b.startDate} → ${b.endDate}</p>
+        </div>
+    `;
+});
+</script>
+
+</body>
+</html>

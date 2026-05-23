@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Account - Blissful</title>
+
+<style>
+body {
+    font-family: Arial;
+    margin: 0;
+    height: 100vh;
+
+    background: url("oceam.jpg")
+    no-repeat center center/cover;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container {
+    position: relative;
+}
+
+.container {
+    background:white;
+    padding:35px;
+    border-radius:25px;
+    width:380px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.15);
+    animation: fade 0.5s ease;
+}
+
+@keyframes fade {
+    from {opacity:0; transform:scale(0.95);}
+    to {opacity:1; transform:scale(1);}
+}
+
+h2 {
+    text-align:center;
+    color:#06b6d4;
+}
+
+
+
+input {
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border-radius:12px;
+    border:2px solid #a5f3fc;
+}
+
+
+button {
+    width:100%;
+    padding:12px;
+    background:linear-gradient(135deg,#06b6d4,#0ea5e9);
+    color:white;
+    border:none;
+    border-radius:20px;
+    cursor:pointer;
+}
+
+button:hover {
+    transform:translateY(-2px);
+}
+
+.toggle {
+    text-align:center;
+    margin-top:12px;
+    color:#0ea5e9;
+    cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h2 id="title">Create Account ✨</h2>
+
+<form id="form">
+
+
+<input type="text" id="firstName" placeholder="First Name">
+<input type="text" id="lastName" placeholder="Last Name">
+<input type="tel" id="phone" placeholder="Phone Number">
+
+
+<input type="email" id="email" placeholder="Email" required>
+<input type="password" id="password" placeholder="Password" required>
+
+<button type="submit">Continue</button>
+
+</form>
+
+<div class="toggle" onclick="toggleMode()">Already have an account? Login</div>
+
+</div>
+
+<script>
+
+let isLogin = false;
+
+function toggleMode(){
+    isLogin = !isLogin;
+
+    document.getElementById("title").innerText =
+        isLogin ? "Login ✈️" : "Create Account ✨";
+
+    document.getElementById("firstName").style.display = isLogin ? "none":"block";
+    document.getElementById("lastName").style.display = isLogin ? "none":"block";
+    document.getElementById("phone").style.display = isLogin ? "none":"block";
+
+    document.querySelector(".toggle").innerText =
+        isLogin ? "Create new account" : "Already have an account? Login";
+}
+
+
+
+document.getElementById("form").addEventListener("submit", function(e){
+    e.preventDefault();
+
+    const email = document.getElementById("email").value;
+    const password = document.getElementById("password").value;
+
+    let users = JSON.parse(localStorage.getItem("users")) || {};
+
+    if(isLogin){
+        // LOGIN
+        if(users[email] && users[email].password === password){
+            localStorage.setItem("currentUser", email);
+            alert("Login successful ✈️");
+            window.location.href = "index.html";
+        } else {
+            alert("Invalid email or password");
+        }
+
+    } else {
+        
+        const firstName = document.getElementById("firstName").value;
+        const lastName = document.getElementById("lastName").value;
+        const phone = document.getElementById("phone").value;
+
+        
+        if(!firstName || !lastName || !phone){
+            alert("Please fill all fields");
+            return;
+        }
+
+        if(users[email]){
+            alert("Account already exists, please login");
+            return;
+        }
+
+        users[email] = {
+            firstName,
+            lastName,
+            phone,
+            password
+        };
+
+        localStorage.setItem("users", JSON.stringify(users));
+
+        alert("Account created successfully 🎉");
+        toggleMode();
+    }
+});
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,976 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>c
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blissful - Discover the World</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">Blissful Visits<span class="logo">🌍</span></div>
+            
+            <div class="nav-links">
+                <a href="#home" class="nav-link">Home</a>
+                <div class="dropdown">
+                    <a href="#" class="nav-link dropdown-toggle">Packages ▼</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#hot-deals">Discounted Packages</a></li>
+                        <li><a href="#value">Value for Money</a></li>
+                        <li><a href="#luxury">Luxury Deals</a></li>
+                        <li><a href="#india">India Travel</a></li>
+                    </ul>
+                </div>
+                <a href="#about" class="nav-link">About Us</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="bookpage.html" class="nav-link">Book Your Trip</a>
+                <a href="loginpage.html" class="nav-link">Sign In / Log In</a>
+                <a href="history.html" class="nav-link">Trip History</a>
+
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="Ocean Paradise">
+        </div>
+        <div class="hero-content">
+            <h1>Discover the World</h1>
+            <p class="hero-quote">"Travel is the only thing you buy that makes you richer"</p>
+            <a href="#hot-deals" class="btn btn-white">Explore Deals Now</a>
+        </div>
+    </section>
+
+    <!-- HOT DEALS -->
+    <section class="section" id="hot-deals">
+        <div class="container">
+            <h2 class="section-title">Hot Deals <span class="highlight-pink">20% OFF</span></h2>
+            <div class="packages-grid">
+
+                <div class="package-card">
+                    <div class="card-image">
+                        <img src="https://tse4.mm.bing.net/th/id/OIP.b2eItx_3INCy3jl9fwKnsAHaFQ?pid=Api&h=220&P=0" alt="Maldives">
+                    </div>
+                    <div class="card-content">
+                        <h3>Maldives Escape</h3>
+                        <div class="price">
+                            <span class="current-price">Rs 1,19,999</span>
+                            <span class="original-price">Rs 1,49,999</span>
+                        </div>
+                        <a href="#modal-maldives" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+
+                <div class="package-card">
+                    <div class="card-image">
+                        <img src="https://tse4.mm.bing.net/th/id/OIP.fkyp-QENVbXZzEpDRYA6FAHaE8?pid=Api&h=220&P=0" alt="Bali">
+                    </div>
+                    <div class="card-content">
+                        <h3>Bali Paradise</h3>
+                        <div class="price">
+                            <span class="current-price">Rs 44,999</span>
+                            <span class="original-price">Rs 56,999</span>
+                        </div>
+                        <a href="#modal-bali-deal" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+
+                <div class="package-card">
+                    <div class="card-image">
+                        <img src="https://tse1.mm.bing.net/th/id/OIP.FFFecE44suTyX7EXDUfPCAHaE7?pid=Api&h=220&P=0" alt="Thailand">
+                    </div>
+                    <div class="card-content">
+                        <h3>Thailand Bliss</h3>
+                        <div class="price">
+                            <span class="current-price">Rs 39,999</span>
+                            <span class="original-price">Rs 49,999</span>
+                        </div>
+                        <a href="#modal-thailand-deal" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+
+                <div class="package-card">
+                    <div class="card-image">
+                        <img src="https://wallpapers.com/images/hd/picturesque-burj-khalifa-in-dubai-d42i2bs6kmwyq4pp.jpg" alt="Dubai">
+                    </div>
+                    <div class="card-content">
+                        <h3>Dubai Luxury</h3>
+                        <div class="price">
+                            <span class="current-price">Rs 89,999</span>
+                            <span class="original-price">Rs 1,12,999</span>
+                        </div>
+                        <a href="#modal-dubai-deal" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+
+                <div class="package-card">
+                    <div class="card-image">
+                        <img src="https://tse4.mm.bing.net/th/id/OIP.L5bDt7yOIEfQVvWdR_Nv4gHaEK?pid=Api&h=220&P=0" alt="Swiss Alps">
+                    </div>
+                    <div class="card-content">
+                        <h3>Swiss Alps</h3>
+                        <div class="price">
+                            <span class="current-price">Rs 1,29,999</span>
+                            <span class="original-price">Rs 1,62,999</span>
+                        </div>
+                        <a href="#modal-swiss-deal" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+
+                <div class="package-card">
+                    <div class="card-image">
+                        <img src="https://wallpapercave.com/wp/w8Lgiy5.jpg" alt="Goa">
+                    </div>
+                    <div class="card-content">
+                        <h3>Goa Beach Vibes</h3>
+                        <div class="price">
+                            <span class="current-price">Rs 19,999</span>
+                            <span class="original-price">Rs 24,999</span>
+                        </div>
+                        <a href="#modal-goa-deal" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- VALUE FOR MONEY -->
+    <section class="section" id="value">
+        <div class="container">
+            <h2 class="section-title">Value for Money Packages</h2>
+            <div class="packages-grid">
+
+                <div class="package-card">
+                    <div class="card-image">
+                        <img src="https://tse3.mm.bing.net/th/id/OIP.zVeQvB--ejIGz6ZccKagLAHaEK?pid=Api&h=220&P=0" alt="Bali">
+                    </div>
+                    <div class="card-content">
+                        <h3>Bali</h3>
+                        <p class="duration">7 Days / 6 Nights</p>
+                        <p class="description">Pristine beaches, temples & vibrant culture</p>
+                        <div class="price"><span class="current-price">Rs 55,000</span></div>
+                        <a href="#modal-bali-vfm" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+
+                <div class="package-card">
+                    <div class="card-image">
+                        <img src="https://www.paradisevietnam.com/public/backend/uploads/where-to-stay-in-halong-bay/places-to-visit-in-halong-bay_(7).jpg" alt="Vietnam">
+                    </div>
+                    <div class="card-content">
+                        <h3>Vietnam</h3>
+                        <p class="duration">6 Days / 5 Nights</p>
+                        <p class="description">Halong Bay cruise & ancient cities</p>
+                        <div class="price"><span class="current-price">Rs 48,000</span></div>
+                        <a href="#modal-vietnam" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+
+                <div class="package-card">
+                    <div class="card-image">
+                        <img src="https://i.pinimg.com/originals/6f/bf/32/6fbf32c6ef255c744c3a64658daabd21.jpg" alt="Thailand">
+                    </div>
+                    <div class="card-content">
+                        <h3>Thailand</h3>
+                        <p class="duration">8 Days / 7 Nights</p>
+                        <p class="description">Bangkok, Phuket & island hopping</p>
+                        <div class="price"><span class="current-price">Rs 52,000</span></div>
+                        <a href="#modal-thailand-vfm" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+
+                <div class="package-card">
+                    <div class="card-image">
+                        <img src="https://buddymantra.com/wp-content/uploads/2016/10/Sri-Lanka-Heritage-Tour.jpg" alt="Sri Lanka">
+                    </div>
+                    <div class="card-content">
+                        <h3>Sri Lanka</h3>
+                        <p class="duration">7 Days / 6 Nights</p>
+                        <p class="description">Beaches, tea plantations & wildlife</p>
+                        <div class="price"><span class="current-price">Rs 49,000</span></div>
+                        <a href="#modal-srilanka" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+
+                <div class="package-card">
+                    <div class="card-image">
+                        <img src="https://www.nepal-travel-guide.com/wp-content/uploads/2020/07/1-11-1024x576.jpeg" alt="Nepal">
+                    </div>
+                    <div class="card-content">
+                        <h3>Nepal</h3>
+                        <p class="duration">6 Days / 5 Nights</p>
+                        <p class="description">Kathmandu & Himalayan foothills</p>
+                        <div class="price"><span class="current-price">Rs 42,000</span></div>
+                        <a href="#modal-nepal" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+
+                <div class="package-card">
+                    <div class="card-image">
+                        <img src="https://globalcastaway.com/wp-content/uploads/2020/05/the-ultimate-indonesia-landmarks.jpg" alt="Indonesia">
+                    </div>
+                    <div class="card-content">
+                        <h3>Indonesia</h3>
+                        <p class="duration">9 Days / 8 Nights</p>
+                        <p class="description">Bali & Komodo adventure</p>
+                        <div class="price"><span class="current-price">Rs 68,000</span></div>
+                        <a href="#modal-indonesia" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LUXURY DEALS -->
+    <section class="section " id="luxury">
+        <div class="container">
+            <h2 class="section-title">Luxury Deals</h2>
+            <div class="packages-grid">
+
+                <div class="package-card">
+                    <div class="card-image">
+                        <img src="https://tse3.mm.bing.net/th/id/OIP.uydQOK2j-1bpRVTO2FziRwHaE8?pid=Api&h=220&P=0" alt="Australia">
+                        <div class="badge luxury">5-Star Luxury</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Australia</h3>
+                        <div class="price"><span class="current-price">Rs 5,00,000</span></div>
+                        <a href="#modal-australia" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+
+                <div class="package-card">
+                    <div class="card-image">
+                        <img src="https://img.freepik.com/premium-photo/eiffel-tower-with-bridge-river-seine-paris-france_776674-993749.jpg?w=996" alt="Paris">
+                        <div class="badge luxury">5-Star Luxury</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Paris</h3>
+                        <div class="price"><span class="current-price">Rs 3,50,000</span></div>
+                        <a href="#modal-paris" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+
+                <div class="package-card">
+                    <div class="card-image">
+                        <img src="https://www.internationaltraveller.com/wp-content/uploads/2015/11/shutterstock_279572969.jpg" alt="Switzerland">
+                        <div class="badge luxury">5-Star Luxury</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Switzerland</h3>
+                        <div class="price"><span class="current-price">Rs 4,00,000</span></div>
+                        <a href="#modal-switzerland" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- INDIA TRAVEL PACKAGES -->
+    <section class="section" id="india">
+        <div class="container">
+            <h2 class="section-title">India Travel Packages</h2>
+            <div class="packages-grid">
+
+                <div class="package-card">
+                    <div class="card-image">
+                        <img src="https://web.archive.org/web/20220523215239im_/https://indiafamousfor.com/wp-content/uploads/2017/03/Negheriting-Shiva-Doul.jpg" alt="Assam">
+                    </div>
+                    <div class="card-content">
+                        <h3>Assam</h3>
+                        <p class="duration">4 Days / 3 Nights</p>
+                        <p class="description">Tea gardens, wildlife & ancient temples</p>
+                        <div class="price"><span class="current-price">Rs 30,000</span></div>
+                        <a href="#modal-assam" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+
+                <div class="package-card">
+                    <div class="card-image">
+                        <img src="https://tse3.mm.bing.net/th/id/OIP.ZoRVx1JmKVXC2WgXkJentQHaE8?pid=Api&h=220&P=0" alt="Manali">
+                    </div>
+                    <div class="card-content">
+                        <h3>Manali</h3>
+                        <p class="duration">5 Days / 4 Nights</p>
+                        <p class="description">Snow-capped mountains & adventure</p>
+                        <div class="price"><span class="current-price">Rs 28,000</span></div>
+                        <a href="#modal-manali" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+
+                <div class="package-card">
+                    <div class="card-image">
+                        <img src="https://tse1.mm.bing.net/th/id/OIP.uT7Wl0kVemIz-HmT58PSqwHaEK?pid=Api&h=220&P=0" alt="Kerala">
+                    </div>
+                    <div class="card-content">
+                        <h3>Kerala</h3>
+                        <p class="duration">6 Days / 5 Nights</p>
+                        <p class="description">Backwaters, beaches & Ayurveda</p>
+                        <div class="price"><span class="current-price">Rs 35,000</span></div>
+                        <a href="#modal-kerala" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+
+                <div class="package-card">
+                    <div class="card-image">
+                        <img src="https://tse1.mm.bing.net/th/id/OIP.e5J2PJxcbwOspHDEe6ikEAHaE8?pid=Api&h=220&P=0" alt="Jaipur">
+                    </div>
+                    <div class="card-content">
+                        <h3>Jaipur</h3>
+                        <p class="duration">4 Days / 3 Nights</p>
+                        <p class="description">Pink City & royal heritage</p>
+                        <div class="price"><span class="current-price">Rs 22,000</span></div>
+                        <a href="#modal-jaipur" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+
+                <div class="package-card">
+                    <div class="card-image">
+                        <img src="https://picsum.photos/id/1015/600/400" alt="Kashmir">
+                    </div>
+                    <div class="card-content">
+                        <h3>Kashmir</h3>
+                        <p class="duration">7 Days / 6 Nights</p>
+                        <p class="description">Paradise on Earth</p>
+                        <div class="price"><span class="current-price">Rs 48,000</span></div>
+                        <a href="#modal-kashmir" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+
+                <div class="package-card">
+                    <div class="card-image">
+                        <img src="https://media01.stockfood.com/largepreviews/MjE4MTcwNzE1MA==/70377650-Hindu-temple-at-Ganges-river-Rishikesh-Uttarakhand-India.jpg" alt="Rishikesh">
+                    </div>
+                    <div class="card-content">
+                        <h3>Rishikesh</h3>
+                        <p class="duration">5 Days / 4 Nights</p>
+                        <p class="description">Yoga capital & river rafting</p>
+                        <div class="price"><span class="current-price">Rs 27,000</span></div>
+                        <a href="#modal-rishikesh" class="btn btn-primary">View Details</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT US -->
+    <section class="section" id="about">
+        <div class="container">
+            <div class="about-content">
+                <h2 class="section-title">About<span class ="webname"> Blissful Visits</span></h2>
+                <p>Blissful is your gateway to vibrant ocean-inspired adventures. We create unforgettable journeys with a focus on quality, value, and luxury.</p>
+                <p>From tropical islands to majestic mountains, every package is designed to make you richer through travel.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+        <div class="container">
+            <h2 class="section-title">Get in Touch</h2>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <p><strong>Email:</strong> hello@blissful.travel</p>
+                    <p><strong>Phone:</strong> +91 98765 43210</p>
+                    <p><strong>Address:</strong> Ocean Tower, Marine Drive, Mumbai</p>
+                </div>
+                <div class="contact-form">
+                    <form>
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                        <input type="text" placeholder="Subject">
+                        <textarea placeholder="Your Message" required></textarea>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Blissful</h3>
+                    <p>Making your travel dreams come true. Discover the world with us.</p>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li><a href="mailto:hello@blissful.travel">hello@blissful.travel</a></li>
+                        <li><a href="tel:+919876543210">+91 9843889883</a></li>
+                        <li>Ocean Tower, Marine Drive, Mumbai</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">© 2026 Blissful. All rights reserved.</div>
+        </div>
+    </footer>
+
+    <!-- MALDIVES -->
+    <div id="modal-maldives" class="modal-overlay">
+        <div class="modal-box">
+            <a href="#hot-deals" class="modal-close">×</a>
+            <img class="modal-img" src="https://tse4.mm.bing.net/th/id/OIP.b2eItx_3INCy3jl9fwKnsAHaFQ?pid=Api&h=220&P=0" alt="Maldives">
+            <div class="modal-title">Maldives Escape</div>
+            <div class="modal-duration">5 Days / 4 Nights</div>
+            <div class="modal-price-row">
+                <span class="modal-price">Rs 1,19,999</span>
+                <span class="modal-original-price">Rs 1,49,999</span>
+            </div>
+            <p class="modal-desc">Experience paradise with stunning overwater villas, crystal-clear turquoise waters, and vibrant coral reefs. The Maldives is the ultimate tropical escape for couples and luxury seekers.</p>
+            <div class="modal-includes">
+                <h4>Package Includes:</h4>
+                <ul>
+                    <li>5 Nights in 5-Star Overwater Villa</li>
+                    <li>Return Flights (Economy)</li>
+                    <li>All Meals (Breakfast, Lunch & Dinner)</li>
+                    <li>Snorkeling Session</li>
+                    <li>Sunset Cruise</li>
+                    <li>Airport Speedboat Transfer</li>
+                </ul>
+            </div>
+            <a href="bookpage.html" class="modal-book-btn">Book Now</a>
+             
+        </div>
+    </div>
+
+    <!-- BALI DEAL -->
+    <div id="modal-bali-deal" class="modal-overlay">
+        <div class="modal-box">
+            <a href="#hot-deals" class="modal-close">×</a>
+            <img class="modal-img" src="https://tse4.mm.bing.net/th/id/OIP.fkyp-QENVbXZzEpDRYA6FAHaE8?pid=Api&h=220&P=0" alt="Bali">
+            <div class="modal-title">Bali Paradise</div>
+            <div class="modal-duration">6 Days / 5 Nights</div>
+            <div class="modal-price-row">
+                <span class="modal-price">Rs 44,999</span>
+                <span class="modal-original-price">Rs 56,999</span>
+            </div>
+            <p class="modal-desc">Dive into Bali's magical blend of ancient Hindu temples, emerald rice terraces, and world-class surf beaches. A perfect mix of culture, nature, and relaxation.</p>
+            <div class="modal-includes">
+                <h4>Package Includes:</h4>
+                <ul>
+                    <li>5 Nights in 4-Star Resort</li>
+                    <li>Return Flights</li>
+                    <li>Daily Breakfast</li>
+                    <li>Ubud Temple Tour</li>
+                    <li>Kuta Beach Day Trip</li>
+                    <li>Airport Transfers</li>
+                </ul>
+            </div>
+            <!-- <a href="#" class="modal-book-btn">Book Now</a> -->
+            <a href="bookpage.html" class="modal-book-btn">Book Now</a>
+        </div>
+    </div>
+
+    <!-- THAILAND DEAL -->
+    <div id="modal-thailand-deal" class="modal-overlay">
+        <div class="modal-box">
+            <a href="#hot-deals" class="modal-close">×</a>
+            <img class="modal-img" src="https://tse1.mm.bing.net/th/id/OIP.FFFecE44suTyX7EXDUfPCAHaE7?pid=Api&h=220&P=0" alt="Thailand">
+            <div class="modal-title">Thailand Bliss</div>
+            <div class="modal-duration">5 Days / 4 Nights</div>
+            <div class="modal-price-row">
+                <span class="modal-price">Rs 39,999</span>
+                <span class="modal-original-price">Rs 49,999</span>
+            </div>
+            <p class="modal-desc">From the buzzing streets of Bangkok to the serene beaches of Krabi, Thailand offers a rich tapestry of flavours, temples, and tropical islands.</p>
+            <div class="modal-includes">
+                <h4>Package Includes:</h4>
+                <ul>
+                    <li>4 Nights in 4-Star Hotel</li>
+                    <li>Return Flights</li>
+                    <li>Daily Breakfast</li>
+                    <li>Bangkok City Tour</li>
+                    <li>Phi Phi Island Trip</li>
+                    <li>All Airport Transfers</li>
+                </ul>
+            </div>
+            <a href="bookpage.html" class="modal-book-btn">Book Now</a>
+        </div>
+    </div>
+
+    <!-- DUBAI DEAL -->
+    <div id="modal-dubai-deal" class="modal-overlay">
+        <div class="modal-box">
+            <a href="#hot-deals" class="modal-close">×</a>
+            <img class="modal-img" src="https://wallpapers.com/images/hd/picturesque-burj-khalifa-in-dubai-d42i2bs6kmwyq4pp.jpg" alt="Dubai">
+            <div class="modal-title">Dubai Luxury</div>
+            <div class="modal-duration">5 Days / 4 Nights</div>
+            <div class="modal-price-row">
+                <span class="modal-price">Rs 89,999</span>
+                <span class="modal-original-price">Rs 1,12,999</span>
+            </div>
+            <p class="modal-desc">Experience the glittering skyline of Dubai, from the towering Burj Khalifa to golden desert safaris and world-class shopping malls.</p>
+            <div class="modal-includes">
+                <h4>Package Includes:</h4>
+                <ul>
+                    <li>4 Nights in 5-Star Hotel</li>
+                    <li>Return Flights</li>
+                    <li>Daily Breakfast</li>
+                    <li>Burj Khalifa (148th Floor)</li>
+                    <li>Desert Safari with BBQ Dinner</li>
+                    <li>Dubai City Tour</li>
+                    <li>Airport Transfers</li>
+                </ul>
+            </div>
+           <a href="bookpage.html" class="modal-book-btn">Book Now</a>
+        </div>
+    </div>
+
+    <!-- SWISS DEAL -->
+    <div id="modal-swiss-deal" class="modal-overlay">
+        <div class="modal-box">
+            <a href="#hot-deals" class="modal-close">×</a>
+            <img class="modal-img" src="https://tse4.mm.bing.net/th/id/OIP.L5bDt7yOIEfQVvWdR_Nv4gHaEK?pid=Api&h=220&P=0" alt="Swiss Alps">
+            <div class="modal-title">Swiss Alps</div>
+            <div class="modal-duration">7 Days / 6 Nights</div>
+            <div class="modal-price-row">
+                <span class="modal-price">Rs 1,29,999</span>
+                <span class="modal-original-price">Rs 1,62,999</span>
+            </div>
+            <p class="modal-desc">Discover the breathtaking Swiss Alps with snow-capped peaks, charming villages, pristine lakes, and the iconic Jungfrau railway experience.</p>
+            <div class="modal-includes">
+                <h4>Package Includes:</h4>
+                <ul>
+                    <li>6 Nights in 4-Star Swiss Hotel</li>
+                    <li>Return Flights</li>
+                    <li>Daily Breakfast & Dinner</li>
+                    <li>Jungfrau Railway Pass</li>
+                    <li>Interlaken Day Tour</li>
+                    <li>Lucerne City Walk</li>
+                    <li>Airport Transfers</li>
+                </ul>
+            </div>
+           <a href="bookpage.html" class="modal-book-btn">Book Now</a>
+        </div>
+    </div>
+
+    <!-- GOA DEAL -->
+    <div id="modal-goa-deal" class="modal-overlay">
+        <div class="modal-box">
+            <a href="#hot-deals" class="modal-close">×</a>
+            <img class="modal-img" src="https://wallpapercave.com/wp/w8Lgiy5.jpg" alt="Goa">
+            <div class="modal-title">Goa Beach Vibes</div>
+            <div class="modal-duration">4 Days / 3 Nights</div>
+            <div class="modal-price-row">
+                <span class="modal-price">Rs 19,999</span>
+                <span class="modal-original-price">Rs 24,999</span>
+            </div>
+            <p class="modal-desc">Soak up the sun on Goa's famous golden beaches, savour fresh seafood, explore Portuguese-era churches, and enjoy the vibrant nightlife.</p>
+            <div class="modal-includes">
+                <h4>Package Includes:</h4>
+                <ul>
+                    <li>3 Nights in Beach Resort</li>
+                    <li>Return Flights</li>
+                    <li>Daily Breakfast</li>
+                    <li>North Goa Sightseeing Tour</li>
+                    <li>South Goa Beach Hopping</li>
+                    <li>Water Sports Session</li>
+                    <li>Airport Transfers</li>
+                </ul>
+            </div>
+            <a href="bookpage.html" class="modal-book-btn">Book Now</a>
+        </div>
+    </div>
+
+    <!-- BALI VFM -->
+    <div id="modal-bali-vfm" class="modal-overlay">
+        <div class="modal-box">
+            <a href="#value" class="modal-close">×</a>
+            <img class="modal-img" src="https://tse3.mm.bing.net/th/id/OIP.zVeQvB--ejIGz6ZccKagLAHaEK?pid=Api&h=220&P=0" alt="Bali">
+            <div class="modal-title">Bali – Value Package</div>
+            <div class="modal-duration">7 Days / 6 Nights</div>
+            <div class="modal-price-row"><span class="modal-price">Rs 55,000</span></div>
+            <p class="modal-desc">An extended Bali escape packed with culture, adventure, and relaxation. Explore rice terraces, sacred temples, volcanic mountains, and beachside sunsets.</p>
+            <div class="modal-includes">
+                <h4>Package Includes:</h4>
+                <ul>
+                    <li>6 Nights in 4-Star Resort</li>
+                    <li>Return Flights</li>
+                    <li>Daily Breakfast</li>
+                    <li>Ubud Cultural Tour</li>
+                    <li>Mount Batur Sunrise Trek</li>
+                    <li>Tanah Lot Temple Visit</li>
+                    <li>Spa Session</li>
+                    <li>Airport Transfers</li>
+                </ul>
+            </div>
+            <a href="bookpage.html" class="modal-book-btn">Book Now</a>
+        </div>
+    </div>
+
+    <!-- VIETNAM -->
+    <div id="modal-vietnam" class="modal-overlay">
+        <div class="modal-box">
+            <a href="#value" class="modal-close">×</a>
+            <img class="modal-img" src="https://www.paradisevietnam.com/public/backend/uploads/where-to-stay-in-halong-bay/places-to-visit-in-halong-bay_(7).jpg" alt="Vietnam">
+            <div class="modal-title">Vietnam Adventure</div>
+            <div class="modal-duration">6 Days / 5 Nights</div>
+            <div class="modal-price-row"><span class="modal-price">Rs 48,000</span></div>
+            <p class="modal-desc">Cruise through the emerald waters of Halong Bay, stroll the lantern-lit streets of Hoi An, and savour some of the world's most delicious street food.</p>
+            <div class="modal-includes">
+                <h4>Package Includes:</h4>
+                <ul>
+                    <li>5 Nights Hotel + 1 Night Cruise</li>
+                    <li>Return Flights</li>
+                    <li>Daily Breakfast</li>
+                    <li>2-Day Halong Bay Cruise</li>
+                    <li>Hanoi Old Quarter Tour</li>
+                    <li>Hoi An Ancient Town Walk</li>
+                    <li>Airport Transfers</li>
+                </ul>
+            </div>
+          <a href="bookpage.html" class="modal-book-btn">Book Now</a>
+        </div>
+    </div>
+
+    <!-- THAILAND VFM -->
+    <div id="modal-thailand-vfm" class="modal-overlay">
+        <div class="modal-box">
+            <a href="#value" class="modal-close">×</a>
+            <img class="modal-img" src="https://i.pinimg.com/originals/6f/bf/32/6fbf32c6ef255c744c3a64658daabd21.jpg" alt="Thailand">
+            <div class="modal-title">Thailand Extended</div>
+            <div class="modal-duration">8 Days / 7 Nights</div>
+            <div class="modal-price-row"><span class="modal-price">Rs 52,000</span></div>
+            <p class="modal-desc">The ultimate Thailand experience — Bangkok's grand palaces, Chiang Mai's night bazaars, Phuket's azure beaches, and island-hopping adventures.</p>
+            <div class="modal-includes">
+                <h4>Package Includes:</h4>
+                <ul>
+                    <li>7 Nights in 3-4 Star Hotels</li>
+                    <li>Return Flights</li>
+                    <li>Daily Breakfast</li>
+                    <li>Bangkok Grand Palace Tour</li>
+                    <li>Chiang Mai Day Trip</li>
+                    <li>Phi Phi Island Snorkeling</li>
+                    <li>All Airport Transfers</li>
+                </ul>
+            </div>
+           <a href="bookpage.html" class="modal-book-btn">Book Now</a>
+        </div>
+    </div>
+
+    <!-- SRI LANKA -->
+    <div id="modal-srilanka" class="modal-overlay">
+        <div class="modal-box">
+            <a href="#value" class="modal-close">×</a>
+            <img class="modal-img" src="https://buddymantra.com/wp-content/uploads/2016/10/Sri-Lanka-Heritage-Tour.jpg" alt="Sri Lanka">
+            <div class="modal-title">Sri Lanka Splendour</div>
+            <div class="modal-duration">7 Days / 6 Nights</div>
+            <div class="modal-price-row"><span class="modal-price">Rs 49,000</span></div>
+            <p class="modal-desc">From misty tea plantations in Nuwara Eliya to the ancient rock fortress of Sigiriya and the pristine beaches of Mirissa, Sri Lanka is a gem waiting to be discovered.</p>
+            <div class="modal-includes">
+                <h4>Package Includes:</h4>
+                <ul>
+                    <li>6 Nights in 3-4 Star Hotels</li>
+                    <li>Return Flights</li>
+                    <li>Daily Breakfast</li>
+                    <li>Sigiriya Rock Fortress</li>
+                    <li>Kandy Temple of the Tooth</li>
+                    <li>Tea Plantation Visit</li>
+                    <li>Whale Watching (Mirissa)</li>
+                    <li>Airport Transfers</li>
+                </ul>
+            </div>
+           <a href="bookpage.html" class="modal-book-btn">Book Now</a>
+        </div>
+    </div>
+
+    <!-- NEPAL -->
+    <div id="modal-nepal" class="modal-overlay">
+        <div class="modal-box">
+            <a href="#value" class="modal-close">×</a>
+            <img class="modal-img" src="https://www.nepal-travel-guide.com/wp-content/uploads/2020/07/1-11-1024x576.jpeg" alt="Nepal">
+            <div class="modal-title">Nepal Himalayan Retreat</div>
+            <div class="modal-duration">6 Days / 5 Nights</div>
+            <div class="modal-price-row"><span class="modal-price">Rs 42,000</span></div>
+            <p class="modal-desc">Immerse yourself in the spiritual atmosphere of Kathmandu, marvel at the Himalayan skyline, and trek through scenic mountain villages.</p>
+            <div class="modal-includes">
+                <h4>Package Includes:</h4>
+                <ul>
+                    <li>5 Nights in Kathmandu Hotel</li>
+                    <li>Return Flights</li>
+                    <li>Daily Breakfast</li>
+                    <li>Pashupatinath Temple Visit</li>
+                    <li>Nagarkot Sunrise Trek</li>
+                    <li>Pokhara Lakeside Day Trip</li>
+                    <li>Boudhanath Stupa Tour</li>
+                    <li>Airport Transfers</li>
+                </ul>
+            </div>
+           <a href="bookpage.html" class="modal-book-btn">Book Now</a>
+        </div>
+    </div>
+
+    <!-- INDONESIA -->
+    <div id="modal-indonesia" class="modal-overlay">
+        <div class="modal-box">
+            <a href="#value" class="modal-close">×</a>
+            <img class="modal-img" src="https://globalcastaway.com/wp-content/uploads/2020/05/the-ultimate-indonesia-landmarks.jpg" alt="Indonesia">
+            <div class="modal-title">Indonesia Grand Tour</div>
+            <div class="modal-duration">9 Days / 8 Nights</div>
+            <div class="modal-price-row"><span class="modal-price">Rs 68,000</span></div>
+            <p class="modal-desc">Explore three incredible Indonesian islands — the cultural heart of Java, the spiritual beauty of Bali, and the legendary Komodo dragons of Flores.</p>
+            <div class="modal-includes">
+                <h4>Package Includes:</h4>
+                <ul>
+                    <li>8 Nights in 3-4 Star Hotels</li>
+                    <li>Return Flights + Inter-island Flights</li>
+                    <li>Daily Breakfast</li>
+                    <li>Borobudur Temple (Java)</li>
+                    <li>Komodo National Park Boat Tour</li>
+                    <li>Ubud Monkey Forest (Bali)</li>
+                    <li>Volcano Hike (Bromo)</li>
+                    <li>All Transfers</li>
+                </ul>
+            </div>
+          <a href="bookpage.html" class="modal-book-btn">Book Now</a>
+        </div>
+    </div>
+
+    <!-- AUSTRALIA -->
+    <div id="modal-australia" class="modal-overlay">
+        <div class="modal-box">
+            <a href="#luxury" class="modal-close">×</a>
+            <img class="modal-img" src="https://tse3.mm.bing.net/th/id/OIP.uydQOK2j-1bpRVTO2FziRwHaE8?pid=Api&h=220&P=0" alt="Australia">
+            <div class="modal-title">Australia Luxury Tour</div>
+            <div class="modal-duration">10 Days / 9 Nights</div>
+            <div class="modal-price-row"><span class="modal-price">Rs 5,00,000</span></div>
+            <p class="modal-desc">An extraordinary journey across Australia — the iconic Sydney Opera House, the Great Barrier Reef, the rugged Outback, and the cosmopolitan laneways of Melbourne.</p>
+            <div class="modal-includes">
+                <h4>Package Includes:</h4>
+                <ul>
+                    <li>9 Nights in 5-Star Hotels</li>
+                    <li>Business Class Return Flights</li>
+                    <li>All Meals Included</li>
+                    <li>Sydney Opera House Tour</li>
+                    <li>Great Barrier Reef Snorkeling</li>
+                    <li>Uluru Sunset Experience</li>
+                    <li>Melbourne Food & Wine Tour</li>
+                    <li>Private Airport Transfers</li>
+                </ul>
+            </div>
+          <a href="bookpage.html" class="modal-book-btn">Book Now</a>
+        </div>
+    </div>
+
+    <!-- PARIS -->
+    <div id="modal-paris" class="modal-overlay">
+        <div class="modal-box">
+            <a href="#luxury" class="modal-close">×</a>
+            <img class="modal-img" src="https://img.freepik.com/premium-photo/eiffel-tower-with-bridge-river-seine-paris-france_776674-993749.jpg?w=996" alt="Paris">
+            <div class="modal-title">Paris Luxury Escape</div>
+            <div class="modal-duration">7 Days / 6 Nights</div>
+            <div class="modal-price-row"><span class="modal-price">Rs 3,50,000</span></div>
+            <p class="modal-desc">Indulge in the timeless romance of Paris — from the glittering Eiffel Tower and world-class museums to Michelin-starred dining and couture shopping on the Champs-Élysées.</p>
+            <div class="modal-includes">
+                <h4>Package Includes:</h4>
+                <ul>
+                    <li>6 Nights in 5-Star Boutique Hotel</li>
+                    <li>Business Class Return Flights</li>
+                    <li>Daily Breakfast & Select Dinners</li>
+                    <li>Eiffel Tower Private Access</li>
+                    <li>Louvre Museum Skip-the-Line</li>
+                    <li>Seine River Dinner Cruise</li>
+                    <li>Versailles Day Trip</li>
+                    <li>Private Transfers</li>
+                </ul>
+            </div>
+           <a href="bookpage.html" class="modal-book-btn">Book Now</a>
+        </div>
+    </div>
+
+    <!-- SWITZERLAND -->
+    <div id="modal-switzerland" class="modal-overlay">
+        <div class="modal-box">
+            <a href="#luxury" class="modal-close">×</a>
+            <img class="modal-img" src="https://www.internationaltraveller.com/wp-content/uploads/2015/11/shutterstock_279572969.jpg" alt="Switzerland">
+            <div class="modal-title">Switzerland Luxury Tour</div>
+            <div class="modal-duration">8 Days / 7 Nights</div>
+            <div class="modal-price-row"><span class="modal-price">Rs 4,00,000</span></div>
+            <p class="modal-desc">Experience Switzerland in ultimate luxury — iconic Swiss train journeys, glacier panoramas, private cheese and chocolate experiences, and pristine alpine lakes.</p>
+            <div class="modal-includes">
+                <h4>Package Includes:</h4>
+                <ul>
+                    <li>7 Nights in 5-Star Alpine Hotels</li>
+                    <li>Business Class Return Flights</li>
+                    <li>All Meals Included</li>
+                    <li>Glacier Express Train Journey</li>
+                    <li>Jungfraujoch (Top of Europe)</li>
+                    <li>Private Matterhorn Helicopter Tour</li>
+                    <li>Geneva Watch Museum Visit</li>
+                    <li>Private Chauffeur Transfers</li>
+                </ul>
+            </div>
+           <a href="bookpage.html" class="modal-book-btn">Book Now</a>
+        </div>
+    </div>
+
+    <!-- ASSAM -->
+    <div id="modal-assam" class="modal-overlay">
+        <div class="modal-box">
+            <a href="#india" class="modal-close">×</a>
+            <img class="modal-img" src="https://images.travelandleisureasia.com/wp-content/uploads/sites/2/2024/01/29131356/Majuli-HIFI-Abhilekh-Saikia-Shutterstock-feature-1600x900.jpg" alt="Assam">
+            <div class="modal-title">Assam Discovery</div>
+            <div class="modal-duration">4 Days / 3 Nights</div>
+            <div class="modal-price-row"><span class="modal-price">Rs 30,000</span></div>
+            <p class="modal-desc">Discover the enchanting flavours of Assam — lush tea gardens, the mighty Brahmaputra river, rare one-horned rhinos at Kaziranga, and ancient Ahom temples.</p>
+            <div class="modal-includes">
+                <h4>Package Includes:</h4>
+                <ul>
+                    <li>3 Nights in Tea Garden Resort</li>
+                    <li>Return Flights</li>
+                    <li>Daily Breakfast</li>
+                    <li>Kaziranga National Park Safari</li>
+                    <li>Tea Garden Visit & Tasting</li>
+                    <li>Kamakhya Temple Tour</li>
+                    <li>Brahmaputra River Cruise</li>
+                    <li>Airport Transfers</li>
+                </ul>
+            </div>
+          <a href="bookpage.html" class="modal-book-btn">Book Now</a>
+        </div>
+    </div>
+
+    <!-- MANALI -->
+    <div id="modal-manali" class="modal-overlay">
+        <div class="modal-box">
+            <a href="#india" class="modal-close">×</a>
+            <img class="modal-img" src="https://tse3.mm.bing.net/th/id/OIP.ZoRVx1JmKVXC2WgXkJentQHaE8?pid=Api&h=220&P=0" alt="Manali">
+            <div class="modal-title">Manali Mountain Escape</div>
+            <div class="modal-duration">5 Days / 4 Nights</div>
+            <div class="modal-price-row"><span class="modal-price">Rs 28,000</span></div>
+            <p class="modal-desc">Escape to the snow-covered peaks and pine forests of Manali. From thrilling adventure sports to serene Himalayan monasteries, this is a mountain lover's paradise.</p>
+            <div class="modal-includes">
+                <h4>Package Includes:</h4>
+                <ul>
+                    <li>4 Nights in Mountain Resort</li>
+                    <li>Return Flights to Kullu</li>
+                    <li>Daily Breakfast & Dinner</li>
+                    <li>Rohtang Pass Snow Experience</li>
+                    <li>Solang Valley Adventure Sports</li>
+                    <li>Hadimba Devi Temple Visit</li>
+                    <li>Old Manali Market Walk</li>
+                    <li>Airport Transfers</li>
+                </ul>
+            </div>
+          <a href="bookpage.html" class="modal-book-btn">Book Now</a>
+        </div>
+    </div>
+
+    <!-- KERALA -->
+    <div id="modal-kerala" class="modal-overlay">
+        <div class="modal-box">
+            <a href="#india" class="modal-close">×</a>
+            <img class="modal-img" src="https://tse1.mm.bing.net/th/id/OIP.uT7Wl0kVemIz-HmT58PSqwHaEK?pid=Api&h=220&P=0" alt="Kerala">
+            <div class="modal-title">Kerala – God's Own Country</div>
+            <div class="modal-duration">6 Days / 5 Nights</div>
+            <div class="modal-price-row"><span class="modal-price">Rs 35,000</span></div>
+            <p class="modal-desc">Drift through the tranquil backwaters on a traditional houseboat, rejuvenate with authentic Ayurvedic treatments, and explore spice plantations and pristine beaches.</p>
+            <div class="modal-includes">
+                <h4>Package Includes:</h4>
+                <ul>
+                    <li>3 Nights Hotel + 1 Night Houseboat</li>
+                    <li>Return Flights</li>
+                    <li>Daily Breakfast</li>
+                    <li>Alleppey Houseboat Cruise</li>
+                    <li>Munnar Tea Garden Tour</li>
+                    <li>Ayurvedic Massage Session</li>
+                    <li>Kathakali Dance Show</li>
+                    <li>Airport Transfers</li>
+                </ul>
+            </div>
+           <a href="bookpage.html" class="modal-book-btn">Book Now</a>
+        </div>
+    </div>
+
+    <!-- JAIPUR -->
+    <div id="modal-jaipur" class="modal-overlay">
+        <div class="modal-box">
+            <a href="#india" class="modal-close">×</a>
+            <img class="modal-img" src="https://tse1.mm.bing.net/th/id/OIP.e5J2PJxcbwOspHDEe6ikEAHaE8?pid=Api&h=220&P=0" alt="Jaipur">
+            <div class="modal-title">Jaipur Royal Heritage</div>
+            <div class="modal-duration">4 Days / 3 Nights</div>
+            <div class="modal-price-row"><span class="modal-price">Rs 22,000</span></div>
+            <p class="modal-desc">Step into the royal world of Rajasthan in the Pink City — grand palaces, majestic forts, colourful bazaars, and the timeless charm of Amber Fort.</p>
+            <div class="modal-includes">
+                <h4>Package Includes:</h4>
+                <ul>
+                    <li>3 Nights in Heritage Hotel</li>
+                    <li>Return Flights</li>
+                    <li>Daily Breakfast</li>
+                    <li>Amber Fort Elephant Ride</li>
+                    <li>City Palace & Hawa Mahal Tour</li>
+                    <li>Jaipur Bazaar Shopping Walk</li>
+                    <li>Rajasthani Folk Dinner</li>
+                    <li>Airport Transfers</li>
+                </ul>
+            </div>
+            <a href="bookpage.html" class="modal-book-btn">Book Now</a>
+        </div>
+    </div>
+
+    <!-- KASHMIR -->
+    <div id="modal-kashmir" class="modal-overlay">
+        <div class="modal-box">
+            <a href="#india" class="modal-close">×</a>
+            <img class="modal-img" src="https://picsum.photos/id/1015/600/400" alt="Kashmir">
+            <div class="modal-title">Kashmir – Paradise on Earth</div>
+            <div class="modal-duration">7 Days / 6 Nights</div>
+            <div class="modal-price-row"><span class="modal-price">Rs 48,000</span></div>
+            <p class="modal-desc">Float on a shikara across the shimmering Dal Lake, ride through the famous Mughal Gardens, and be awestruck by the snow-crowned peaks of the Kashmir Valley.</p>
+            <div class="modal-includes">
+                <h4>Package Includes:</h4>
+                <ul>
+                    <li>2 Nights Houseboat + 4 Nights Hotel</li>
+                    <li>Return Flights</li>
+                    <li>Daily Breakfast & Dinner</li>
+                    <li>Dal Lake Shikara Ride</li>
+                    <li>Gulmarg Gondola (Phase I & II)</li>
+                    <li>Pahalgam Valley Day Trip</li>
+                    <li>Mughal Garden Tour</li>
+                    <li>Airport Transfers</li>
+                </ul>
+            </div>
+           <a href="bookpage.html" class="modal-book-btn">Book Now</a>
+        </div>
+    </div>
+
+    <!-- RISHIKESH -->
+    <div id="modal-rishikesh" class="modal-overlay">
+        <div class="modal-box">
+            <a href="#india" class="modal-close">×</a>
+            <img class="modal-img" src="https://media01.stockfood.com/largepreviews/MjE4MTcwNzE1MA==/70377650-Hindu-temple-at-Ganges-river-Rishikesh-Uttarakhand-India.jpg" alt="Rishikesh">
+            <div class="modal-title">Rishikesh Spiritual Adventure</div>
+            <div class="modal-duration">5 Days / 4 Nights</div>
+            <div class="modal-price-row"><span class="modal-price">Rs 27,000</span></div>
+            <p class="modal-desc">Embrace the spiritual energy of Rishikesh — the world's yoga capital. Experience white-water rafting, attend Ganga Aarti at sunset, and find inner peace at a riverside ashram.</p>
+            <div class="modal-includes">
+                <h4>Package Includes:</h4>
+                <ul>
+                    <li>4 Nights in Riverside Resort</li>
+                    <li>Return Flights to Dehradun</li>
+                    <li>Daily Breakfast & Dinner</li>
+                    <li>White-Water Rafting (16 km)</li>
+                    <li>Yoga & Meditation Session</li>
+                    <li>Ganga Aarti at Triveni Ghat</li>
+                    <li>Neelkanth Mahadev Temple Trek</li>
+                    <li>Airport Transfers</li>
+                </ul>
+            </div>
+           <a href="bookpage.html" class="modal-book-btn">Book Now</a>
+        </div>
+    </div>
+
+</body>
+</html>
